@@ -19,7 +19,7 @@ def build_report():
     if not API_KEY:
         raise ValueError('Set CMC_API_KEY in environment before running.')
     btc = cmc_get('/v1/cryptocurrency/quotes/latest', {'symbol': 'BTC'})
-    btc_q = btc['data']['BTC'][0]['quote']['USD']
+    btc_q = btc['data']['BTC']['quote']['USD']
     report = {'timestamp_utc': datetime.now(timezone.utc).isoformat(), 'btc_oracle': evaluate_strike(float(btc_q['price'])), 'rwa_top5': [], 'rwa_quotes': {}}
     try:
         rwa_list = cmc_get('/v5/real-world-assets/assets/list', {'limit': 5, 'sort': 'tokenized_market_cap', 'sort_dir': 'desc'})
@@ -35,5 +35,6 @@ def build_report():
 
 if __name__ == '__main__':
     print(json.dumps(build_report(), indent=2))
+
 
 

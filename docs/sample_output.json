@@ -1,0 +1,352 @@
+{
+  "timestamp_utc": "2026-12-07T00:51:50.416209+00:00",
+  "btc_oracle": {
+    "spot_price_usd": 46538.0,
+    "strike_usd": 120000.0,
+    "distance_to_strike_pct": 157.85,
+    "threshold_triggered": false
+  },
+  "rwa_top5": [
+    {
+      "name": "Gold",
+      "symbol": "GOLD",
+      "slug": "gold",
+      "quotes": [
+        {
+          "symbol": "USD",
+          "crypto_id": 2781,
+          "average_tokenized_price": 3776.2915579023056,
+          "tokenized_market_cap": 4623301576.435778,
+          "tokenized_volume_24h": 268628662.6154882,
+          "last_updated": "2026-12-07T00:51:04.000Z"
+        }
+      ],
+      "rwa_id": 1,
+      "asset_type": "commodity",
+      "rwa_rank": 1,
+      "has_tokens": true,
+      "average_tokenized_price": 3776.2915579023056,
+      "tokenized_market_cap": 4623301576.435778,
+      "tokenized_volume_24h": 268628662.6154882,
+      "last_updated": "2026-12-07T00:51:11.000Z"
+    },
+    {
+      "name": "Nvidia Corp",
+      "symbol": "NVDA",
+      "slug": "nvidia",
+      "quotes": [
+        {
+          "symbol": "USD",
+          "crypto_id": 2781,
+          "average_tokenized_price": 138.5349336472318,
+          "tokenized_market_cap": 364009484.4950013,
+          "tokenized_volume_24h": 188768543.07743585,
+          "last_updated": "2026-12-07T00:51:04.000Z"
+        }
+      ],
+      "rwa_id": 2,
+      "asset_type": "stock",
+      "rwa_rank": 5,
+      "has_tokens": true,
+      "average_tokenized_price": 138.5349336472318,
+      "tokenized_market_cap": 364009484.4950013,
+      "tokenized_volume_24h": 188768543.07743585,
+      "last_updated": "2026-12-07T00:51:11.000Z"
+    },
+    {
+      "name": "SpaceX",
+      "symbol": "SPCX",
+      "slug": "spacex",
+      "quotes": [
+        {
+          "symbol": "USD",
+          "crypto_id": 2781,
+          "average_tokenized_price": 132.22754928844967,
+          "tokenized_market_cap": 304254714.01969093,
+          "tokenized_volume_24h": 38765599.38417862,
+          "last_updated": "2026-12-07T00:51:04.000Z"
+        }
+      ],
+      "rwa_id": 9,
+      "asset_type": "stock",
+      "rwa_rank": 9,
+      "has_tokens": true,
+      "average_tokenized_price": 132.22754928844967,
+      "tokenized_market_cap": 304254714.01969093,
+      "tokenized_volume_24h": 38765599.38417862,
+      "last_updated": "2026-12-07T00:51:11.000Z"
+    },
+    {
+      "name": "Circle Internet Group Inc",
+      "symbol": "CRCL",
+      "slug": "circle",
+      "quotes": [
+        {
+          "symbol": "USD",
+          "crypto_id": 2781,
+          "average_tokenized_price": 44.21708832105216,
+          "tokenized_market_cap": 277322902.17289394,
+          "tokenized_volume_24h": 53265573.1219892,
+          "last_updated": "2026-12-07T00:51:04.000Z"
+        }
+      ],
+      "rwa_id": 115,
+      "asset_type": "stock",
+      "rwa_rank": 854,
+      "has_tokens": true,
+      "average_tokenized_price": 44.21708832105216,
+      "tokenized_market_cap": 277322902.17289394,
+      "tokenized_volume_24h": 53265573.1219892,
+      "last_updated": "2026-12-07T00:51:11.000Z"
+    },
+    {
+      "name": "Invesco QQQ Trust",
+      "symbol": "QQQ",
+      "slug": "qqq",
+      "quotes": [
+        {
+          "symbol": "USD",
+          "crypto_id": 2781,
+          "average_tokenized_price": 654.4363980478219,
+          "tokenized_market_cap": 236369173.06324163,
+          "tokenized_volume_24h": 32341946.03440832,
+          "last_updated": "2026-12-07T00:51:04.000Z"
+        }
+      ],
+      "rwa_id": 118,
+      "asset_type": "etf",
+      "rwa_rank": 7810,
+      "has_tokens": true,
+      "average_tokenized_price": 654.4363980478219,
+      "tokenized_market_cap": 236369173.06324163,
+      "tokenized_volume_24h": 32341946.03440832,
+      "last_updated": "2026-12-07T00:51:11.000Z"
+    }
+  ],
+  "rwa_quotes": {
+    "rwa_assets": [
+      {
+        "name": "Gold",
+        "symbol": "GOLD",
+        "slug": "gold",
+        "quotes": [
+          {
+            "symbol": "USD",
+            "crypto_id": 2781,
+            "average_tokenized_price": 3776.2915579023056,
+            "tokenized_market_cap": 4623301576.435778,
+            "tokenized_volume_24h": 268628662.6154882,
+            "last_updated": "2026-12-07T00:51:04.000Z"
+          }
+        ],
+        "rwa_id": 1,
+        "asset_type": "commodity",
+        "rwa_rank": 1,
+        "has_tokens": true,
+        "average_tokenized_price": 3776.2915579023056,
+        "tokenized_market_cap": 4623301576.435778,
+        "tokenized_volume_24h": 268628662.6154882,
+        "last_updated": "2026-12-07T00:51:11.571Z",
+        "tokens": [
+          {
+            "symbol": "PAXG",
+            "name": "PAX Gold",
+            "price": 3777.2224620156585,
+            "crypto_id": 4705,
+            "issuer_id": "68904c24abae9b5b9fb35815",
+            "issuer_name": "Paxos",
+            "market_cap": 1689520692.6503537,
+            "volume_24h": 115700246.65181234
+          },
+          {
+            "symbol": "XAUt",
+            "name": "Tether Gold",
+            "price": 3776.9016964292755,
+            "crypto_id": 5176,
+            "issuer_id": "68904e9cabae9b5b9fb358ac",
+            "issuer_name": "Tether Holdings",
+            "market_cap": 2830499132.2249856,
+            "volume_24h": 151987468.17384616
+          },
+          {
+            "symbol": "XAUM",
+            "name": "Matrixdock Gold",
+            "price": 3791.476406204461,
+            "crypto_id": 34212,
+            "issuer_id": "68905a7babae9b5b9fb35a8d",
+            "issuer_name": "Matrixdock",
+            "market_cap": 65819702.78159241,
+            "volume_24h": 506225.76659496594
+          },
+          {
+            "symbol": "CGO",
+            "name": "Comtech Gold",
+            "price": 122.47107794847606,
+            "crypto_id": 20245,
+            "issuer_id": "68904cceabae9b5b9fb35839",
+            "issuer_name": "Comtech Gold",
+            "market_cap": 17268421.990735125,
+            "volume_24h": 800147.1867964808
+          },
+          {
+            "symbol": "VNXAU",
+            "name": "VNX Gold",
+            "price": 119.89441717211227,
+            "crypto_id": 22492,
+            "issuer_id": "68905b43abae9b5b9fb35a95",
+            "issuer_name": "VNX",
+            "market_cap": 5047554.962945927,
+            "volume_24h": 480.10466163769553
+          },
+          {
+            "symbol": "XAUT0",
+            "name": "Tether Gold Tokens",
+            "price": 3773.1022860471944,
+            "crypto_id": 37082,
+            "issuer_id": "68904e9cabae9b5b9fb358ac",
+            "issuer_name": "Tether Holdings",
+            "market_cap": 14977852.789608674,
+            "volume_24h": 278750.5730514919
+          },
+          {
+            "symbol": "XAU",
+            "name": "Gold (Derivatives)",
+            "price": 3811.6606103463987,
+            "crypto_id": 39344,
+            "issuer_id": "695e11f774b54210f3b95dc3",
+            "issuer_name": "NA (Derivatives)",
+            "market_cap": 0,
+            "volume_24h": 0
+          }
+        ],
+        "tradfi_markets": []
+      },
+      {
+        "name": "Nvidia Corp",
+        "symbol": "NVDA",
+        "slug": "nvidia",
+        "quotes": [
+          {
+            "symbol": "USD",
+            "crypto_id": 2781,
+            "average_tokenized_price": 138.5349336472318,
+            "tokenized_market_cap": 364009484.4950013,
+            "tokenized_volume_24h": 188768543.07743585,
+            "last_updated": "2026-12-07T00:51:04.000Z"
+          }
+        ],
+        "rwa_id": 2,
+        "asset_type": "stock",
+        "rwa_rank": 5,
+        "has_tokens": true,
+        "average_tokenized_price": 138.5349336472318,
+        "tokenized_market_cap": 364009484.4950013,
+        "tokenized_volume_24h": 188768543.07743585,
+        "last_updated": "2026-12-07T00:51:11.575Z",
+        "tokens": [
+          {
+            "symbol": "NVDAX",
+            "name": "NVIDIA tokenized stock (xStock)",
+            "price": 138.83991692759926,
+            "crypto_id": 36992,
+            "issuer_id": "6878977dcbbf471de3366e85",
+            "issuer_name": "Backed Assets",
+            "market_cap": 125333502.25951703,
+            "volume_24h": 43327391.35442604
+          },
+          {
+            "symbol": "NVDA.D",
+            "name": "NVIDIA tokenized stock (Dinari)",
+            "price": null,
+            "crypto_id": 28616,
+            "issuer_id": "688c6172abae9b5b9fb30359",
+            "issuer_name": "Dinari Assets",
+            "market_cap": null,
+            "volume_24h": null
+          },
+          {
+            "symbol": "NVDAon",
+            "name": "NVIDIA Tokenized Stock (Ondo)",
+            "price": 138.97053343804862,
+            "crypto_id": 38093,
+            "issuer_id": "688ca4ccabae9b5b9fb3167a",
+            "issuer_name": "Ondo Assets",
+            "market_cap": 33881846.67707409,
+            "volume_24h": 9690950.683715237
+          },
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA (Derivatives)",
+            "price": 138.21830702171533,
+            "crypto_id": 38153,
+            "issuer_id": "695e11f774b54210f3b95dc3",
+            "issuer_name": "NA (Derivatives)",
+            "market_cap": 0,
+            "volume_24h": 0
+          },
+          {
+            "symbol": "NVDAB",
+            "name": "NVIDIA Tokenized bStocks",
+            "price": 138.52006602956877,
+            "crypto_id": 40215,
+            "issuer_id": "6a2aed5097c45356b1a5f710",
+            "issuer_name": "bStocks",
+            "market_cap": 157303478.69514266,
+            "volume_24h": 74817904.55800577
+          },
+          {
+            "symbol": "rNVDA",
+            "name": "NVIDIA Tokenized Stock (Reality)",
+            "price": 138.28810213513074,
+            "crypto_id": 40605,
+            "issuer_id": "6a43600c282e7240b76c8bbb",
+            "issuer_name": "Reality",
+            "market_cap": 14037772.347082242,
+            "volume_24h": 8460441.285490708
+          },
+          {
+            "symbol": "NVDA",
+            "name": "NVIDIA Tokenized Stock (Robinhood)",
+            "price": 138.80240522391895,
+            "crypto_id": 40685,
+            "issuer_id": "6a465832fbe3004b1a0ea2dd",
+            "issuer_name": "Robinhood",
+            "market_cap": 19234702.332626514,
+            "volume_24h": 19846415.58848146
+          },
+          {
+            "symbol": "WNVDAX",
+            "name": "Wrapped NVIDIA Tokenized stock (xStock)",
+            "price": 138.77785965576186,
+            "crypto_id": 37270,
+            "issuer_id": "6878977dcbbf471de3366e85",
+            "issuer_name": "Backed Assets",
+            "market_cap": 3272942.8227983923,
+            "volume_24h": 1075160.8486540406
+          },
+          {
+            "symbol": "NVDAc",
+            "name": "NVIDIA Corporation Tokenized Stock (Coinbase)",
+            "price": 138.5835484433563,
+            "crypto_id": 42461,
+            "issuer_id": "6a72fe7072996604d45c6733",
+            "issuer_name": "Coinbase",
+            "market_cap": 11073396.077502359,
+            "volume_24h": 31763823.889124632
+          }
+        ],
+        "tradfi_markets": [
+          {
+            "exchange": {
+              "slug": "binance",
+              "name": "Binance",
+              "exchange_id": 270
+            },
+            "ticker": "NVDA",
+            "market_url": "https://www.binance.com/en/stocks/EQ_NVDA"
+          }
+        ]
+      }
+    ]
+  }
+}
