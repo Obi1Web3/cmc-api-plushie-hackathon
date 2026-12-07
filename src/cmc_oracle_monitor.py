@@ -3,7 +3,7 @@ from datetime import datetime, timezone
 
 API_KEY = os.getenv('CMC_API_KEY', '').strip()
 STRIKE_PRICE = float(os.getenv('TARGET_BTC_STRIKE', '120000'))
-BASE = 'https://coinmarketcap.com'
+BASE = 'https://pro-api.coinmarketcap.com'
 
 def cmc_get(path, params=None):
     q = ('?' + urllib.parse.urlencode(params)) if params else ''
@@ -35,4 +35,5 @@ def build_report():
 
 if __name__ == '__main__':
     print(json.dumps(build_report(), indent=2))
+
 
