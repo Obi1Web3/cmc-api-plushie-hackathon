@@ -1,4 +1,4 @@
-import os, json, urllib.request, urllib.parse, urllib.error
+﻿import os, json, urllib.request, urllib.parse, urllib.error
 from datetime import datetime, timezone
 
 API_KEY = os.getenv('CMC_API_KEY', '').strip()
@@ -18,7 +18,7 @@ def evaluate_strike(price, strike=STRIKE_PRICE):
 def build_report():
     if not API_KEY:
         raise ValueError('Set CMC_API_KEY in environment before running.')
-    btc = cmc_get('/v2/cryptocurrency/quotes/latest', {'symbol': 'BTC'})
+    btc = cmc_get('/v1/cryptocurrency/quotes/latest', {'symbol': 'BTC'})
     btc_q = btc['data']['BTC'][0]['quote']['USD']
     report = {'timestamp_utc': datetime.now(timezone.utc).isoformat(), 'btc_oracle': evaluate_strike(float(btc_q['price'])), 'rwa_top5': [], 'rwa_quotes': {}}
     try:
