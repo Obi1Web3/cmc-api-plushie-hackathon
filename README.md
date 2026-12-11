@@ -7,7 +7,7 @@
 </div>
 
 ```console
-obiwan@obi1web3:~$ git clone [https://github.com/Obi1Web3/cmc-rwa-oracle-monitor.git](https://github.com/Obi1Web3/cmc-rwa-oracle-monitor.git)
+obiwan@obi1web3:~$ git clone https://github.com/Obi1Web3/cmc-rwa-oracle-monitor.git
 Cloning into 'cmc-rwa-oracle-monitor'...
 remote: Enumerating objects: done.
 Receiving objects: 100% (128/128), done.
